@@ -4,6 +4,7 @@
 
 Desenvolvedor backend focado em Java e engenharia de IA. Construo produtos com LLMs embarcados sobre APIs sólidas, seguras e prontas para produção.
 
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/gabriell-cavalcanti-3072b835b/)
 [![Read in English](https://img.shields.io/badge/Read_in_English-181717?style=for-the-badge&logo=googletranslate&logoColor=white)](README.en.md)
 
 ---

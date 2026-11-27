@@ -4,6 +4,7 @@
 
 Backend developer focused on Java and AI engineering. I build LLM-powered products on top of reliable, secure, production-ready backends.
 
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/gabriell-cavalcanti-3072b835b/)
 [![Ler em Português](https://img.shields.io/badge/Ler_em_Portugu%C3%AAs-181717?style=for-the-badge&logo=googletranslate&logoColor=white)](README.md)
 
 ---
